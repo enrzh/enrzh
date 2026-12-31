@@ -1,3 +1,5 @@
+<a href="https://me.aiity.de/legacy"><img src="https://raw.githubusercontent.com/enrzh/enrzh/output/room.svg" width="100%" alt="My desk: latest commits on the monitor, the weather outside, a book per language and a sleeping cat"></a>
+
 # 💫 About Me:
 👀Just your casual italy-born chinese living in Germany, who likes to build random stuff
 
